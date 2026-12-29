@@ -4,6 +4,10 @@
 
 A Flask application combines walking directions with restaurant search. A single form collects the starting point and destination. The results page pairs each turn with a distance and lists restaurants near the destination. Both tables can be downloaded as a CSV file.
 
+## Course policy
+
+ECE 30864 course policy prohibits public release of the source code for the assignments featured here. The code and related solutions remain in private repositories. This public repository contains only the project overview, an offline replay and a still image.
+
 [Watch the offline replay](walking-trip.gif) · [View the still image](walking-trip.png) · [Project portfolio](https://jingboyue.com/projects/#ece-30864)
 
 ![A schematic walk from Union Station to Market Square alongside the Flask interface, restaurant results, example itinerary and CSV export](walking-trip.gif)
@@ -27,5 +31,3 @@ The itinerary segment shows Prelab 12. Lab 12 leaves itinerary generation off by
 ## Related coursework
 
 Separate exercises covered Flask and SQLite applications, SQL joins and triggers, SQLAlchemy, and automated tests with pytest and GitHub Actions. A separate Flask application was packaged with Docker and deployed to Google Cloud Run.
-
-This repository contains the project overview and visuals. Course source code and assignment materials remain private.
