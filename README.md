@@ -2,7 +2,7 @@
 
 **ECE 30864 · Purdue University · Spring 2026**
 
-A Flask application combines walking directions with restaurant search. A single form collects the starting point and destination. The results page pairs each turn with a distance and lists restaurants near the destination. Both tables can be downloaded as a CSV file.
+A Flask application combines walking directions with restaurant search. A single form collects the starting point and destination. The results page displays walking directions with distances and lists restaurants near the destination. Both tables can be downloaded as a CSV file.
 
 ## Course policy
 
